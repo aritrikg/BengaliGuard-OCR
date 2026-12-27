@@ -90,7 +90,3 @@ BengaliGuard_OCR_Kaggle.ipynb     Self-contained notebook
 requirements.txt                Local dependencies
 CITATION.cff                    Software citation metadata
 ```
-
-## Upload to GitHub
-
-Extract the ZIP and open the `BengaliGuard-OCR` folder. Create an empty GitHub repository and upload the folder contents so this README sits at the repository root. Git users can initialize a repository in that folder, commit the files, add their GitHub remote, and push. The ZIP contains source, configuration and an example CSV. Dataset images, trained weights, per-crop outputs and dataset-derived manifests are excluded. Dataset terms apply separately. A source-code license has not been selected in this release.
